@@ -1,0 +1,1473 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tournaments.chachhaesports"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:7:5-77
+13-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.VIBRATE" />
+14-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:8:5-66
+14-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:8:22-63
+15
+16    <queries>
+16-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:10:5-15:15
+17        <intent>
+17-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:11:9-14:18
+18            <action android:name="android.intent.action.VIEW" />
+18-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+18-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+19
+20            <data android:scheme="upi" />
+20-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+20-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+21        </intent>
+22        <intent>
+22-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:11:9-15:18
+23            <action android:name="android.intent.action.VIEW" />
+23-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+23-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+24
+25            <data android:scheme="https" />
+25-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+25-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+26        </intent>
+27    </queries> <!-- Create a unique permission for your app and use it so only your app can receive your OneSignal messages. -->
+28    <permission
+28-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:7:5-9:47
+29        android:name="com.tournaments.chachhaesports.permission.C2D_MESSAGE"
+29-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:8:9-63
+30        android:protectionLevel="signature" />
+30-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:9:9-44
+31
+32    <uses-permission android:name="com.tournaments.chachhaesports.permission.C2D_MESSAGE" /> <!-- c2dm RECEIVE are basic requirements for push messages through Google's FCM -->
+32-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:11:5-79
+32-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:11:22-76
+33    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" /> <!-- Required, makes sure notifications are delivered on time. -->
+33-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:17:5-82
+33-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:17:22-79
+34    <uses-permission android:name="android.permission.WAKE_LOCK" />
+34-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:18:5-68
+34-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:18:22-65
+35    <!--
+36 Use to restore notifications the user hasn't interacted with.
+37         They could be missed notifications if the user reboots their device if this isn't in place.
+38    -->
+39    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" /> <!-- START: ShortcutBadger -->
+39-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:29:5-81
+39-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:29:22-78
+40    <!-- Samsung -->
+41    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+41-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:31:5-86
+41-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:31:22-83
+42    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" /> <!-- HTC -->
+42-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:32:5-87
+42-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:32:22-84
+43    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+43-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:33:5-81
+43-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:33:22-78
+44    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" /> <!-- Sony -->
+44-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:34:5-83
+44-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:34:22-80
+45    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+45-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:35:5-88
+45-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:35:22-85
+46    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" /> <!-- Apex -->
+46-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:36:5-92
+46-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:36:22-89
+47    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" /> <!-- Solid -->
+47-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:37:5-84
+47-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:37:22-81
+48    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" /> <!-- Huawei -->
+48-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:38:5-83
+48-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:38:22-80
+49    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+49-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:39:5-91
+49-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:39:22-88
+50    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+50-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:40:5-92
+50-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:40:22-89
+51    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" /> <!-- ZUK -->
+51-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:41:5-93
+51-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:41:22-90
+52    <uses-permission android:name="android.permission.READ_APP_BADGE" /> <!-- OPPO -->
+52-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:42:5-73
+52-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:42:22-70
+53    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+53-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:43:5-82
+53-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:43:22-79
+54    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" /> <!-- EvMe -->
+54-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:44:5-83
+54-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:44:22-80
+55    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+55-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:45:5-88
+55-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:45:22-85
+56    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+56-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:46:5-89
+56-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:46:22-86
+57    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+57-->[com.google.android.recaptcha:recaptcha:18.6.1] D:\Gradle\caches\8.11.1\transforms\017610895bb1110a0bd2050b9d983e8b\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+57-->[com.google.android.recaptcha:recaptcha:18.6.1] D:\Gradle\caches\8.11.1\transforms\017610895bb1110a0bd2050b9d983e8b\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+58    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+58-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:5-77
+58-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:22-74
+59
+60    <permission
+60-->[androidx.core:core:1.18.0] D:\Gradle\caches\8.11.1\transforms\e8fa388c8c614cb9a476c0c1ff59e8e3\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+61        android:name="com.tournaments.chachhaesports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+61-->[androidx.core:core:1.18.0] D:\Gradle\caches\8.11.1\transforms\e8fa388c8c614cb9a476c0c1ff59e8e3\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+62        android:protectionLevel="signature" />
+62-->[androidx.core:core:1.18.0] D:\Gradle\caches\8.11.1\transforms\e8fa388c8c614cb9a476c0c1ff59e8e3\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+63
+64    <uses-permission android:name="com.tournaments.chachhaesports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+64-->[androidx.core:core:1.18.0] D:\Gradle\caches\8.11.1\transforms\e8fa388c8c614cb9a476c0c1ff59e8e3\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+64-->[androidx.core:core:1.18.0] D:\Gradle\caches\8.11.1\transforms\e8fa388c8c614cb9a476c0c1ff59e8e3\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+65    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+65-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+65-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:22-62
+66    <uses-feature
+66-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+67        android:name="android.hardware.camera"
+67-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
+68        android:required="false" />
+68-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
+69    <uses-feature
+69-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+70        android:name="android.hardware.camera.front"
+70-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+71        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+71-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+72    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+73    <uses-feature
+73-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+74        android:name="android.hardware.camera.autofocus"
+74-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+75        android:required="false" />
+75-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+76    <uses-feature
+76-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+77        android:name="android.hardware.camera.flash"
+77-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+78        android:required="false" />
+78-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+79    <uses-feature
+79-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+80        android:name="android.hardware.screen.landscape"
+80-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+81        android:required="false" />
+81-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+82    <uses-feature
+82-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+83        android:name="android.hardware.wifi"
+83-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+84        android:required="false" />
+84-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+85
+86    <application
+86-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:17:5-254:19
+87        android:name="com.tournaments.chachhaesports.MyApplication"
+87-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:18:9-38
+88        android:allowBackup="true"
+88-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:19:9-35
+89        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+89-->[androidx.core:core:1.18.0] D:\Gradle\caches\8.11.1\transforms\e8fa388c8c614cb9a476c0c1ff59e8e3\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+90        android:dataExtractionRules="@xml/data_extraction_rules"
+90-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:20:9-65
+91        android:debuggable="true"
+92        android:extractNativeLibs="false"
+93        android:fullBackupContent="@xml/backup_rules"
+93-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:21:9-54
+94        android:icon="@mipmap/ic_launcher"
+94-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:22:9-43
+95        android:label="@string/app_name"
+95-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:23:9-41
+96        android:networkSecurityConfig="@xml/debug_network"
+96-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\debug\AndroidManifest.xml:1:83-133
+97        android:roundIcon="@mipmap/ic_launcher_round"
+97-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:24:9-54
+98        android:supportsRtl="true"
+98-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:25:9-35
+99        android:testOnly="true"
+100        android:theme="@style/Theme.TuskEsport" >
+100-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:26:9-48
+101        <activity
+101-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:29:9-31:40
+102            android:name="com.tournaments.chachhaesports.ForgotPassActivity"
+102-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:30:13-47
+103            android:exported="false" />
+103-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:31:13-37
+104        <activity
+104-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:33:9-35:40
+105            android:name="com.tournaments.chachhaesports.WithdrawForm"
+105-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:34:13-41
+106            android:exported="false" />
+106-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:35:13-37
+107        <activity
+107-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:37:9-39:40
+108            android:name="com.tournaments.chachhaesports.Withdraw"
+108-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:38:13-37
+109            android:exported="false" />
+109-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:39:13-37
+110        <activity
+110-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:41:9-43:40
+111            android:name="com.tournaments.chachhaesports.Payment"
+111-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:42:13-36
+112            android:exported="false" />
+112-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:43:13-37
+113        <activity
+113-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:45:9-47:40
+114            android:name="com.tournaments.chachhaesports.battle_royale$AddMoney"
+114-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:46:13-51
+115            android:exported="false" />
+115-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:47:13-37
+116        <activity
+116-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:49:9-58:20
+117            android:name="com.tournaments.chachhaesports.chatMessage"
+117-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:50:13-40
+118            android:exported="true" >
+118-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:51:13-36
+119            <intent-filter>
+119-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:52:13-57:29
+120                <action android:name="android.intent.action.VIEW" />
+120-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+120-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+121
+122                <category android:name="android.intent.category.DEFAULT" />
+122-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+122-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+123                <category android:name="android.intent.category.BROWSABLE" />
+123-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+123-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+124
+125                <data
+125-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+126                    android:host="chat"
+127                    android:scheme="chachhaesports" />
+127-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+128            </intent-filter>
+129        </activity>
+130        <activity
+130-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:60:9-62:40
+131            android:name="com.tournaments.chachhaesports.AiAgentActivity"
+131-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:61:13-44
+132            android:exported="false" />
+132-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:62:13-37
+133        <activity
+133-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:64:9-66:40
+134            android:name="com.tournaments.chachhaesports.LD_Details"
+134-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:65:13-39
+135            android:exported="false" />
+135-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:66:13-37
+136        <activity
+136-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:68:9-77:20
+137            android:name="com.tournaments.chachhaesports.contactus"
+137-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:69:13-38
+138            android:exported="true" >
+138-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:70:13-36
+139            <intent-filter>
+139-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:71:13-76:29
+140                <action android:name="android.intent.action.VIEW" />
+140-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+140-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+141
+142                <category android:name="android.intent.category.DEFAULT" />
+142-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+142-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+143                <category android:name="android.intent.category.BROWSABLE" />
+143-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+143-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+144
+145                <data
+145-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+146                    android:host="contact"
+147                    android:scheme="chachhaesports" />
+147-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+148            </intent-filter>
+149        </activity>
+150        <activity
+150-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:79:9-81:40
+151            android:name="com.tournaments.chachhaesports.notificationDetail"
+151-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:80:13-47
+152            android:exported="false" />
+152-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:81:13-37
+153        <activity
+153-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:83:9-85:40
+154            android:name="com.tournaments.chachhaesports.notification"
+154-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:84:13-41
+155            android:exported="false" />
+155-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:85:13-37
+156        <activity
+156-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:87:9-96:20
+157            android:name="com.tournaments.chachhaesports.leaderboard"
+157-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:88:13-40
+158            android:exported="true" >
+158-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:89:13-36
+159            <intent-filter>
+159-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:90:13-95:29
+160                <action android:name="android.intent.action.VIEW" />
+160-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+160-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+161
+162                <category android:name="android.intent.category.DEFAULT" />
+162-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+162-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+163                <category android:name="android.intent.category.BROWSABLE" />
+163-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+163-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+164
+165                <data
+165-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+166                    android:host="leaderboard"
+167                    android:scheme="chachhaesports" />
+167-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+168            </intent-filter>
+169        </activity>
+170        <activity
+170-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:98:9-100:40
+171            android:name="com.tournaments.chachhaesports.result"
+171-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:99:13-35
+172            android:exported="false" />
+172-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:100:13-37
+173        <activity
+173-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:102:9-111:20
+174            android:name="com.tournaments.chachhaesports.transactionsActivity"
+174-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:103:13-49
+175            android:exported="true" >
+175-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:104:13-36
+176            <intent-filter>
+176-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:105:13-110:29
+177                <action android:name="android.intent.action.VIEW" />
+177-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+177-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+178
+179                <category android:name="android.intent.category.DEFAULT" />
+179-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+179-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+180                <category android:name="android.intent.category.BROWSABLE" />
+180-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+180-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+181
+182                <data
+182-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+183                    android:host="transactions"
+184                    android:scheme="chachhaesports" />
+184-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+185            </intent-filter>
+186        </activity>
+187        <activity
+187-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:113:9-122:20
+188            android:name="com.tournaments.chachhaesports.profile"
+188-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:114:13-36
+189            android:exported="true" >
+189-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:115:13-36
+190            <intent-filter>
+190-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:116:13-121:29
+191                <action android:name="android.intent.action.VIEW" />
+191-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+191-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+192
+193                <category android:name="android.intent.category.DEFAULT" />
+193-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+193-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+194                <category android:name="android.intent.category.BROWSABLE" />
+194-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+194-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+195
+196                <data
+196-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+197                    android:host="profile"
+198                    android:scheme="chachhaesports" />
+198-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+199            </intent-filter>
+200        </activity>
+201        <activity
+201-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:124:9-133:20
+202            android:name="com.tournaments.chachhaesports.Lucky_draw"
+202-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:125:13-39
+203            android:exported="true" >
+203-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:126:13-36
+204            <intent-filter>
+204-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:127:13-132:29
+205                <action android:name="android.intent.action.VIEW" />
+205-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+205-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+206
+207                <category android:name="android.intent.category.DEFAULT" />
+207-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+207-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+208                <category android:name="android.intent.category.BROWSABLE" />
+208-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+208-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+209
+210                <data
+210-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+211                    android:host="luckydraw"
+212                    android:scheme="chachhaesports" />
+212-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+213            </intent-filter>
+214        </activity>
+215        <activity
+215-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:135:9-137:40
+216            android:name="com.tournaments.chachhaesports.ongoing"
+216-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:136:13-36
+217            android:exported="false" />
+217-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:137:13-37
+218        <activity
+218-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:139:9-141:40
+219            android:name="com.tournaments.chachhaesports.completed"
+219-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:140:13-38
+220            android:exported="false" />
+220-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:141:13-37
+221        <activity
+221-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:143:9-145:40
+222            android:name="com.tournaments.chachhaesports.upcoming"
+222-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:144:13-37
+223            android:exported="false" />
+223-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:145:13-37
+224        <activity
+224-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:147:9-149:40
+225            android:name="com.tournaments.chachhaesports.details"
+225-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:148:13-36
+226            android:exported="false" />
+226-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:149:13-37
+227        <activity
+227-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:151:9-160:20
+228            android:name="com.tournaments.chachhaesports.MainActivity"
+228-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:152:13-41
+229            android:exported="true" >
+229-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:153:13-36
+230            <intent-filter>
+230-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:154:13-159:29
+231                <action android:name="android.intent.action.VIEW" />
+231-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+231-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+232
+233                <category android:name="android.intent.category.DEFAULT" />
+233-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+233-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+234                <category android:name="android.intent.category.BROWSABLE" />
+234-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+234-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+235
+236                <data
+236-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+237                    android:host="home"
+238                    android:scheme="chachhaesports" />
+238-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+239            </intent-filter>
+240        </activity>
+241        <activity
+241-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:162:9-170:20
+242            android:name="com.tournaments.chachhaesports.login"
+242-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:163:13-34
+243            android:exported="true"
+243-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:165:13-36
+244            android:theme="@style/Theme.App.Starting" >
+244-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:164:13-54
+245            <intent-filter>
+245-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:166:13-169:29
+246                <action android:name="android.intent.action.MAIN" />
+246-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:167:17-69
+246-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:167:25-66
+247
+248                <category android:name="android.intent.category.LAUNCHER" />
+248-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:168:17-77
+248-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:168:27-74
+249            </intent-filter>
+250        </activity>
+251        <activity
+251-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:172:9-181:20
+252            android:name="com.tournaments.chachhaesports.GamerCardActivity"
+252-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:173:13-46
+253            android:exported="true" >
+253-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:174:13-36
+254            <intent-filter>
+254-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:175:13-180:29
+255                <action android:name="android.intent.action.VIEW" />
+255-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+255-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+256
+257                <category android:name="android.intent.category.DEFAULT" />
+257-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+257-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+258                <category android:name="android.intent.category.BROWSABLE" />
+258-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+258-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+259
+260                <data
+260-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+261                    android:host="gamercard"
+262                    android:scheme="chachhaesports" />
+262-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+263            </intent-filter>
+264        </activity>
+265        <activity
+265-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:183:9-185:40
+266            android:name="com.tournaments.chachhaesports.UserSearchActivity"
+266-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:184:13-47
+267            android:exported="false" />
+267-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:185:13-37
+268        <activity
+268-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:187:9-196:20
+269            android:name="com.tournaments.chachhaesports.MissionsActivity"
+269-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:188:13-45
+270            android:exported="true" >
+270-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:189:13-36
+271            <intent-filter>
+271-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:190:13-195:29
+272                <action android:name="android.intent.action.VIEW" />
+272-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+272-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+273
+274                <category android:name="android.intent.category.DEFAULT" />
+274-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+274-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+275                <category android:name="android.intent.category.BROWSABLE" />
+275-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+275-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+276
+277                <data
+277-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+278                    android:host="missions"
+279                    android:scheme="chachhaesports" />
+279-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+280            </intent-filter>
+281        </activity>
+282
+283        <provider
+284            android:name="androidx.core.content.FileProvider"
+285            android:authorities="com.tournaments.chachhaesports.fileprovider"
+286            android:exported="false"
+287            android:grantUriPermissions="true" >
+288            <meta-data
+289                android:name="android.support.FILE_PROVIDER_PATHS"
+290                android:resource="@xml/file_paths" />
+291        </provider>
+292
+293        <activity
+293-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:208:9-217:20
+294            android:name="com.tournaments.chachhaesports.wallet"
+294-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:209:13-35
+295            android:exported="true" >
+295-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:210:13-36
+296            <intent-filter>
+296-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:211:13-216:29
+297                <action android:name="android.intent.action.VIEW" />
+297-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+297-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+298
+299                <category android:name="android.intent.category.DEFAULT" />
+299-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+299-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+300                <category android:name="android.intent.category.BROWSABLE" />
+300-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+300-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+301
+302                <data
+302-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+303                    android:host="wallet"
+304                    android:scheme="chachhaesports" />
+304-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+305            </intent-filter>
+306        </activity>
+307        <activity
+307-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:219:9-228:20
+308            android:name="com.tournaments.chachhaesports.refer_earn"
+308-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:220:13-39
+309            android:exported="true" >
+309-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:221:13-36
+310            <intent-filter>
+310-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:222:13-227:29
+311                <action android:name="android.intent.action.VIEW" />
+311-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+311-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+312
+313                <category android:name="android.intent.category.DEFAULT" />
+313-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+313-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+314                <category android:name="android.intent.category.BROWSABLE" />
+314-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+314-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+315
+316                <data
+316-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+317                    android:host="referearn"
+318                    android:scheme="chachhaesports" />
+318-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+319            </intent-filter>
+320        </activity>
+321        <activity
+321-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:230:9-239:20
+322            android:name="com.tournaments.chachhaesports.battle_royale"
+322-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:231:13-42
+323            android:exported="true" >
+323-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:232:13-36
+324            <intent-filter>
+324-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:233:13-238:29
+325                <action android:name="android.intent.action.VIEW" />
+325-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+325-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+326
+327                <category android:name="android.intent.category.DEFAULT" />
+327-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+327-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+328                <category android:name="android.intent.category.BROWSABLE" />
+328-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+328-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+329
+330                <data
+330-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+331                    android:host="battleroyale"
+332                    android:scheme="chachhaesports" />
+332-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+333            </intent-filter>
+334        </activity>
+335        <activity
+335-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:241:9-243:40
+336            android:name="com.tournaments.chachhaesports.AddMoney"
+336-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:242:13-37
+337            android:exported="false" />
+337-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:243:13-37
+338        <activity
+338-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:245:9-247:40
+339            android:name="com.tournaments.chachhaesports.SlotAndUidActivity"
+339-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:246:13-47
+340            android:exported="false" />
+340-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:247:13-37
+341        <activity
+341-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:249:9-253:48
+342            android:name="com.tournaments.chachhaesports.signup"
+342-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:250:13-35
+343            android:colorMode="hdr"
+343-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:251:13-36
+344            android:exported="false"
+344-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:252:13-37
+345            android:label="@string/app_name" />
+345-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:253:13-45
+346
+347        <service
+347-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:19:9-28:19
+348            android:name="com.google.firebase.components.ComponentDiscoveryService"
+348-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:20:13-84
+349            android:directBootAware="true"
+349-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+350            android:exported="false" >
+350-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:21:13-37
+351            <meta-data
+351-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:22:13-24:85
+352                android:name="com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayKtxRegistrar"
+352-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:23:17-147
+353                android:value="com.google.firebase.components.ComponentRegistrar" />
+353-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:24:17-82
+354            <meta-data
+354-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:25:13-27:85
+355                android:name="com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayRegistrar"
+355-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:26:17-144
+356                android:value="com.google.firebase.components.ComponentRegistrar" />
+356-->[com.google.firebase:firebase-inappmessaging-display:21.0.2] D:\Gradle\caches\8.11.1\transforms\d2d699ff38bae20cba8527731c46b546\transformed\firebase-inappmessaging-display-21.0.2\AndroidManifest.xml:27:17-82
+357            <meta-data
+357-->[com.google.firebase:firebase-inappmessaging:21.0.2] D:\Gradle\caches\8.11.1\transforms\3158db2513692ddd9942618a3ab086b5\transformed\firebase-inappmessaging-21.0.2\AndroidManifest.xml:14:13-16:85
+358                android:name="com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingKtxRegistrar"
+358-->[com.google.firebase:firebase-inappmessaging:21.0.2] D:\Gradle\caches\8.11.1\transforms\3158db2513692ddd9942618a3ab086b5\transformed\firebase-inappmessaging-21.0.2\AndroidManifest.xml:15:17-132
+359                android:value="com.google.firebase.components.ComponentRegistrar" />
+359-->[com.google.firebase:firebase-inappmessaging:21.0.2] D:\Gradle\caches\8.11.1\transforms\3158db2513692ddd9942618a3ab086b5\transformed\firebase-inappmessaging-21.0.2\AndroidManifest.xml:16:17-82
+360            <meta-data
+360-->[com.google.firebase:firebase-inappmessaging:21.0.2] D:\Gradle\caches\8.11.1\transforms\3158db2513692ddd9942618a3ab086b5\transformed\firebase-inappmessaging-21.0.2\AndroidManifest.xml:17:13-19:85
+361                android:name="com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingRegistrar"
+361-->[com.google.firebase:firebase-inappmessaging:21.0.2] D:\Gradle\caches\8.11.1\transforms\3158db2513692ddd9942618a3ab086b5\transformed\firebase-inappmessaging-21.0.2\AndroidManifest.xml:18:17-129
+362                android:value="com.google.firebase.components.ComponentRegistrar" />
+362-->[com.google.firebase:firebase-inappmessaging:21.0.2] D:\Gradle\caches\8.11.1\transforms\3158db2513692ddd9942618a3ab086b5\transformed\firebase-inappmessaging-21.0.2\AndroidManifest.xml:19:17-82
+363            <meta-data
+363-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:69:13-71:85
+364                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+364-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:70:17-109
+365                android:value="com.google.firebase.components.ComponentRegistrar" />
+365-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:71:17-82
+366            <meta-data
+366-->[com.google.firebase:firebase-database:21.0.0] D:\Gradle\caches\8.11.1\transforms\8dae075089e7dbad69aa80aa57446ecc\transformed\firebase-database-21.0.0\AndroidManifest.xml:29:13-31:85
+367                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+367-->[com.google.firebase:firebase-database:21.0.0] D:\Gradle\caches\8.11.1\transforms\8dae075089e7dbad69aa80aa57446ecc\transformed\firebase-database-21.0.0\AndroidManifest.xml:30:17-120
+368                android:value="com.google.firebase.components.ComponentRegistrar" />
+368-->[com.google.firebase:firebase-database:21.0.0] D:\Gradle\caches\8.11.1\transforms\8dae075089e7dbad69aa80aa57446ecc\transformed\firebase-database-21.0.0\AndroidManifest.xml:31:17-82
+369            <meta-data
+369-->[com.google.firebase:firebase-database:21.0.0] D:\Gradle\caches\8.11.1\transforms\8dae075089e7dbad69aa80aa57446ecc\transformed\firebase-database-21.0.0\AndroidManifest.xml:32:13-34:85
+370                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+370-->[com.google.firebase:firebase-database:21.0.0] D:\Gradle\caches\8.11.1\transforms\8dae075089e7dbad69aa80aa57446ecc\transformed\firebase-database-21.0.0\AndroidManifest.xml:33:17-109
+371                android:value="com.google.firebase.components.ComponentRegistrar" />
+371-->[com.google.firebase:firebase-database:21.0.0] D:\Gradle\caches\8.11.1\transforms\8dae075089e7dbad69aa80aa57446ecc\transformed\firebase-database-21.0.0\AndroidManifest.xml:34:17-82
+372            <meta-data
+372-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:57:13-59:85
+373                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+373-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:58:17-122
+374                android:value="com.google.firebase.components.ComponentRegistrar" />
+374-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:59:17-82
+375            <meta-data
+375-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:60:13-62:85
+376                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+376-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:61:17-119
+377                android:value="com.google.firebase.components.ComponentRegistrar" />
+377-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:62:17-82
+378            <meta-data
+378-->[com.google.firebase:firebase-storage:21.0.1] D:\Gradle\caches\8.11.1\transforms\bded209c20d2ea8f92f7f7694875453b\transformed\firebase-storage-21.0.1\AndroidManifest.xml:30:13-32:85
+379                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+379-->[com.google.firebase:firebase-storage:21.0.1] D:\Gradle\caches\8.11.1\transforms\bded209c20d2ea8f92f7f7694875453b\transformed\firebase-storage-21.0.1\AndroidManifest.xml:31:17-118
+380                android:value="com.google.firebase.components.ComponentRegistrar" />
+380-->[com.google.firebase:firebase-storage:21.0.1] D:\Gradle\caches\8.11.1\transforms\bded209c20d2ea8f92f7f7694875453b\transformed\firebase-storage-21.0.1\AndroidManifest.xml:32:17-82
+381            <meta-data
+381-->[com.google.firebase:firebase-storage:21.0.1] D:\Gradle\caches\8.11.1\transforms\bded209c20d2ea8f92f7f7694875453b\transformed\firebase-storage-21.0.1\AndroidManifest.xml:33:13-35:85
+382                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+382-->[com.google.firebase:firebase-storage:21.0.1] D:\Gradle\caches\8.11.1\transforms\bded209c20d2ea8f92f7f7694875453b\transformed\firebase-storage-21.0.1\AndroidManifest.xml:34:17-107
+383                android:value="com.google.firebase.components.ComponentRegistrar" />
+383-->[com.google.firebase:firebase-storage:21.0.1] D:\Gradle\caches\8.11.1\transforms\bded209c20d2ea8f92f7f7694875453b\transformed\firebase-storage-21.0.1\AndroidManifest.xml:35:17-82
+384            <meta-data
+384-->[com.google.firebase:firebase-appcheck:17.1.0] D:\Gradle\caches\8.11.1\transforms\598dc9a4332fceaeaa13dfc10557f7c4\transformed\firebase-appcheck-17.1.0\AndroidManifest.xml:25:13-27:85
+385                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+385-->[com.google.firebase:firebase-appcheck:17.1.0] D:\Gradle\caches\8.11.1\transforms\598dc9a4332fceaeaa13dfc10557f7c4\transformed\firebase-appcheck-17.1.0\AndroidManifest.xml:26:17-120
+386                android:value="com.google.firebase.components.ComponentRegistrar" />
+386-->[com.google.firebase:firebase-appcheck:17.1.0] D:\Gradle\caches\8.11.1\transforms\598dc9a4332fceaeaa13dfc10557f7c4\transformed\firebase-appcheck-17.1.0\AndroidManifest.xml:27:17-82
+387            <meta-data
+387-->[com.google.firebase:firebase-appcheck:17.1.0] D:\Gradle\caches\8.11.1\transforms\598dc9a4332fceaeaa13dfc10557f7c4\transformed\firebase-appcheck-17.1.0\AndroidManifest.xml:28:13-30:85
+388                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+388-->[com.google.firebase:firebase-appcheck:17.1.0] D:\Gradle\caches\8.11.1\transforms\598dc9a4332fceaeaa13dfc10557f7c4\transformed\firebase-appcheck-17.1.0\AndroidManifest.xml:29:17-117
+389                android:value="com.google.firebase.components.ComponentRegistrar" />
+389-->[com.google.firebase:firebase-appcheck:17.1.0] D:\Gradle\caches\8.11.1\transforms\598dc9a4332fceaeaa13dfc10557f7c4\transformed\firebase-appcheck-17.1.0\AndroidManifest.xml:30:17-82
+390            <meta-data
+390-->[com.google.firebase:firebase-installations:17.2.0] D:\Gradle\caches\8.11.1\transforms\3dfb565e5d91ac35e63c77f510a6a20b\transformed\firebase-installations-17.2.0\AndroidManifest.xml:15:13-17:85
+391                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+391-->[com.google.firebase:firebase-installations:17.2.0] D:\Gradle\caches\8.11.1\transforms\3dfb565e5d91ac35e63c77f510a6a20b\transformed\firebase-installations-17.2.0\AndroidManifest.xml:16:17-130
+392                android:value="com.google.firebase.components.ComponentRegistrar" />
+392-->[com.google.firebase:firebase-installations:17.2.0] D:\Gradle\caches\8.11.1\transforms\3dfb565e5d91ac35e63c77f510a6a20b\transformed\firebase-installations-17.2.0\AndroidManifest.xml:17:17-82
+393            <meta-data
+393-->[com.google.firebase:firebase-installations:17.2.0] D:\Gradle\caches\8.11.1\transforms\3dfb565e5d91ac35e63c77f510a6a20b\transformed\firebase-installations-17.2.0\AndroidManifest.xml:18:13-20:85
+394                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+394-->[com.google.firebase:firebase-installations:17.2.0] D:\Gradle\caches\8.11.1\transforms\3dfb565e5d91ac35e63c77f510a6a20b\transformed\firebase-installations-17.2.0\AndroidManifest.xml:19:17-127
+395                android:value="com.google.firebase.components.ComponentRegistrar" />
+395-->[com.google.firebase:firebase-installations:17.2.0] D:\Gradle\caches\8.11.1\transforms\3dfb565e5d91ac35e63c77f510a6a20b\transformed\firebase-installations-17.2.0\AndroidManifest.xml:20:17-82
+396            <meta-data
+396-->[com.google.firebase:firebase-common-ktx:21.0.0] D:\Gradle\caches\8.11.1\transforms\f776136788a9f10a2ca4ef8e5fc0bf90\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+397                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+397-->[com.google.firebase:firebase-common-ktx:21.0.0] D:\Gradle\caches\8.11.1\transforms\f776136788a9f10a2ca4ef8e5fc0bf90\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+398                android:value="com.google.firebase.components.ComponentRegistrar" />
+398-->[com.google.firebase:firebase-common-ktx:21.0.0] D:\Gradle\caches\8.11.1\transforms\f776136788a9f10a2ca4ef8e5fc0bf90\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+399            <meta-data
+399-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+400                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+400-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+401                android:value="com.google.firebase.components.ComponentRegistrar" />
+401-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+402            <meta-data
+402-->[com.google.firebase:firebase-abt:21.1.1] D:\Gradle\caches\8.11.1\transforms\c982de56e7ace0c73ced541eadeffe3b\transformed\firebase-abt-21.1.1\AndroidManifest.xml:12:13-14:85
+403                android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+403-->[com.google.firebase:firebase-abt:21.1.1] D:\Gradle\caches\8.11.1\transforms\c982de56e7ace0c73ced541eadeffe3b\transformed\firebase-abt-21.1.1\AndroidManifest.xml:13:17-109
+404                android:value="com.google.firebase.components.ComponentRegistrar" />
+404-->[com.google.firebase:firebase-abt:21.1.1] D:\Gradle\caches\8.11.1\transforms\c982de56e7ace0c73ced541eadeffe3b\transformed\firebase-abt-21.1.1\AndroidManifest.xml:14:17-82
+405            <meta-data
+405-->[com.google.firebase:firebase-datatransport:18.2.0] D:\Gradle\caches\8.11.1\transforms\4c2863b0b8cdf7b3e90418cfcfdedf73\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+406                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+406-->[com.google.firebase:firebase-datatransport:18.2.0] D:\Gradle\caches\8.11.1\transforms\4c2863b0b8cdf7b3e90418cfcfdedf73\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+407                android:value="com.google.firebase.components.ComponentRegistrar" />
+407-->[com.google.firebase:firebase-datatransport:18.2.0] D:\Gradle\caches\8.11.1\transforms\4c2863b0b8cdf7b3e90418cfcfdedf73\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+408        </service>
+409
+410        <provider
+410-->[com.squareup.picasso:picasso:2.71828] D:\Gradle\caches\8.11.1\transforms\aa227b192c8f2cc78e017f8c94e54cbd\transformed\picasso-2.71828\AndroidManifest.xml:8:9-11:40
+411            android:name="com.squareup.picasso.PicassoProvider"
+411-->[com.squareup.picasso:picasso:2.71828] D:\Gradle\caches\8.11.1\transforms\aa227b192c8f2cc78e017f8c94e54cbd\transformed\picasso-2.71828\AndroidManifest.xml:9:13-64
+412            android:authorities="com.tournaments.chachhaesports.com.squareup.picasso"
+412-->[com.squareup.picasso:picasso:2.71828] D:\Gradle\caches\8.11.1\transforms\aa227b192c8f2cc78e017f8c94e54cbd\transformed\picasso-2.71828\AndroidManifest.xml:10:13-72
+413            android:exported="false" />
+413-->[com.squareup.picasso:picasso:2.71828] D:\Gradle\caches\8.11.1\transforms\aa227b192c8f2cc78e017f8c94e54cbd\transformed\picasso-2.71828\AndroidManifest.xml:11:13-37
+414
+415        <receiver
+415-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:49:9-60:20
+416            android:name="com.onesignal.FCMBroadcastReceiver"
+416-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:50:13-62
+417            android:exported="true"
+417-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:51:13-36
+418            android:permission="com.google.android.c2dm.permission.SEND" >
+418-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:52:13-73
+419
+420            <!-- High priority so OneSignal payloads can be filtered from other FCM receivers -->
+421            <intent-filter android:priority="999" >
+421-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:55:13-59:29
+421-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:55:28-50
+422                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+422-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:56:17-81
+422-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:56:25-78
+423
+424                <category android:name="com.tournaments.chachhaesports" />
+424-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:58:17-61
+424-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:58:27-58
+425            </intent-filter>
+426        </receiver>
+427
+428        <service
+428-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:62:9-68:19
+429            android:name="com.onesignal.HmsMessageServiceOneSignal"
+429-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:63:13-68
+430            android:exported="false" >
+430-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:64:13-37
+431            <intent-filter>
+431-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:65:13-67:29
+432                <action android:name="com.huawei.push.action.MESSAGING_EVENT" />
+432-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:66:17-81
+432-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:66:25-78
+433            </intent-filter>
+434        </service>
+435
+436        <activity
+436-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:70:9-78:20
+437            android:name="com.onesignal.NotificationOpenedActivityHMS"
+437-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:71:13-71
+438            android:exported="true"
+438-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:72:13-36
+439            android:noHistory="true"
+439-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:73:13-37
+440            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+440-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:74:13-72
+441            <intent-filter>
+441-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:75:13-77:29
+442                <action android:name="android.intent.action.VIEW" />
+442-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+442-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+443            </intent-filter>
+444        </activity>
+445
+446        <service
+446-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:80:9-82:40
+447            android:name="com.onesignal.FCMIntentService"
+447-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:81:13-58
+448            android:exported="false" />
+448-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:82:13-37
+449        <service
+449-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:83:9-86:72
+450            android:name="com.onesignal.FCMIntentJobService"
+450-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:84:13-61
+451            android:exported="false"
+451-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:85:13-37
+452            android:permission="android.permission.BIND_JOB_SERVICE" />
+452-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:86:13-69
+453        <service
+453-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:87:9-90:43
+454            android:name="com.onesignal.SyncService"
+454-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:88:13-53
+455            android:exported="false"
+455-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:89:13-37
+456            android:stopWithTask="true" />
+456-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:90:13-40
+457        <service
+457-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:91:9-94:72
+458            android:name="com.onesignal.SyncJobService"
+458-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:92:13-56
+459            android:exported="false"
+459-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:93:13-37
+460            android:permission="android.permission.BIND_JOB_SERVICE" />
+460-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:94:13-69
+461
+462        <activity
+462-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:96:9-99:75
+463            android:name="com.onesignal.PermissionsActivity"
+463-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:97:13-61
+464            android:exported="false"
+464-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:98:13-37
+465            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+465-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:99:13-72
+466
+467        <receiver
+467-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:101:9-103:39
+468            android:name="com.onesignal.NotificationDismissReceiver"
+468-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:102:13-69
+469            android:exported="true" />
+469-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:103:13-36
+470        <receiver
+470-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:104:9-111:20
+471            android:name="com.onesignal.BootUpReceiver"
+471-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:105:13-56
+472            android:exported="true" >
+472-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:106:13-36
+473            <intent-filter>
+473-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:107:13-110:29
+474                <action android:name="android.intent.action.BOOT_COMPLETED" />
+474-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:108:17-79
+474-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:108:25-76
+475                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+475-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:109:17-82
+475-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:109:25-79
+476            </intent-filter>
+477        </receiver>
+478        <receiver
+478-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:112:9-118:20
+479            android:name="com.onesignal.UpgradeReceiver"
+479-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:113:13-57
+480            android:exported="true" >
+480-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:114:13-36
+481            <intent-filter>
+481-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:115:13-117:29
+482                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+482-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:116:17-84
+482-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:116:25-81
+483            </intent-filter>
+484        </receiver>
+485
+486        <activity
+486-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:120:9-126:75
+487            android:name="com.onesignal.NotificationOpenedReceiver"
+487-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:121:13-68
+488            android:excludeFromRecents="true"
+488-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:122:13-46
+489            android:exported="true"
+489-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:123:13-36
+490            android:noHistory="true"
+490-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:124:13-37
+491            android:taskAffinity=""
+491-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:125:13-36
+492            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+492-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:126:13-72
+493        <activity
+493-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:127:9-132:75
+494            android:name="com.onesignal.NotificationOpenedReceiverAndroid22AndOlder"
+494-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:128:13-85
+495            android:excludeFromRecents="true"
+495-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:129:13-46
+496            android:exported="true"
+496-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:130:13-36
+497            android:noHistory="true"
+497-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:131:13-37
+498            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+498-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:132:13-72
+499        <activity
+499-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:29:9-46:20
+500            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+500-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:30:13-80
+501            android:excludeFromRecents="true"
+501-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:31:13-46
+502            android:exported="true"
+502-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:32:13-36
+503            android:launchMode="singleTask"
+503-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:33:13-44
+504            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+504-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:34:13-72
+505            <intent-filter>
+505-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:35:13-45:29
+506                <action android:name="android.intent.action.VIEW" />
+506-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+506-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+507
+508                <category android:name="android.intent.category.DEFAULT" />
+508-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+508-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+509                <category android:name="android.intent.category.BROWSABLE" />
+509-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+509-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+510
+511                <data
+511-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+512                    android:host="firebase.auth"
+513                    android:path="/"
+514                    android:scheme="genericidp" />
+514-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+515            </intent-filter>
+516        </activity>
+517        <activity
+517-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:47:9-64:20
+518            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+518-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:48:13-79
+519            android:excludeFromRecents="true"
+519-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:49:13-46
+520            android:exported="true"
+520-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:50:13-36
+521            android:launchMode="singleTask"
+521-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:51:13-44
+522            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+522-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:52:13-72
+523            <intent-filter>
+523-->[com.google.firebase:firebase-auth:23.2.1] D:\Gradle\caches\8.11.1\transforms\1b8cc3134f03bfb43d082229c3bbd004\transformed\firebase-auth-23.2.1\AndroidManifest.xml:53:13-63:29
+524                <action android:name="android.intent.action.VIEW" />
+524-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:13-65
+524-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:12:21-62
+525
+526                <category android:name="android.intent.category.DEFAULT" />
+526-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:17-76
+526-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:54:27-73
+527                <category android:name="android.intent.category.BROWSABLE" />
+527-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:17-78
+527-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:55:27-75
+528
+529                <data
+529-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:13-42
+530                    android:host="firebase.auth"
+531                    android:path="/"
+532                    android:scheme="recaptcha" />
+532-->C:\Users\Rishabh Pathak\Desktop\ChachhaEsports-Android\app\src\main\AndroidManifest.xml:13:19-39
+533            </intent-filter>
+534        </activity>
+535
+536        <service
+536-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+537            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+537-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+538            android:enabled="true"
+538-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+539            android:exported="false" >
+539-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+540            <meta-data
+540-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+541                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+541-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+542                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+542-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+543        </service>
+544
+545        <activity
+545-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+546            android:name="androidx.credentials.playservices.HiddenActivity"
+546-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+547            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+547-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+548            android:enabled="true"
+548-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+549            android:exported="false"
+549-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+550            android:fitsSystemWindows="true"
+550-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+551            android:theme="@style/Theme.Hidden" >
+551-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] D:\Gradle\caches\8.11.1\transforms\995d8e1ffdc18c8ff4c010bd51249c64\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+552        </activity>
+553        <activity
+553-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+554            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+554-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+555            android:excludeFromRecents="true"
+555-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+556            android:exported="false"
+556-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+557            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+557-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+558        <!--
+559            Service handling Google Sign-In user revocation. For apps that do not integrate with
+560            Google Sign-In, this service will never be started.
+561        -->
+562        <service
+562-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+563            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+563-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+564            android:exported="true"
+564-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+565            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+565-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+566            android:visibleToInstantApps="true" />
+566-->[com.google.android.gms:play-services-auth:20.7.0] D:\Gradle\caches\8.11.1\transforms\32040c97124a0560f9f0fd8fd43639aa\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+567
+568        <receiver
+568-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:29:9-40:20
+569            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+569-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:30:13-78
+570            android:exported="true"
+570-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:31:13-36
+571            android:permission="com.google.android.c2dm.permission.SEND" >
+571-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:32:13-73
+572            <intent-filter>
+572-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:33:13-35:29
+573                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+573-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:56:17-81
+573-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:56:25-78
+574            </intent-filter>
+575
+576            <meta-data
+576-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:37:13-39:40
+577                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+577-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:38:17-92
+578                android:value="true" />
+578-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:39:17-37
+579        </receiver>
+580        <!--
+581             FirebaseMessagingService performs security checks at runtime,
+582             but set to not exported to explicitly avoid allowing another app to call it.
+583        -->
+584        <service
+584-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:46:9-53:19
+585            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+585-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:47:13-82
+586            android:directBootAware="true"
+586-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:48:13-43
+587            android:exported="false" >
+587-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:49:13-37
+588            <intent-filter android:priority="-500" >
+588-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:50:13-52:29
+588-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:50:28-51
+589                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+589-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:51:17-78
+589-->[com.google.firebase:firebase-messaging:23.4.1] D:\Gradle\caches\8.11.1\transforms\248450465ef6c2a893c496032d216cfb\transformed\firebase-messaging-23.4.1\AndroidManifest.xml:51:25-75
+590            </intent-filter>
+591        </service>
+592
+593        <activity
+593-->[com.google.android.gms:play-services-base:18.1.0] D:\Gradle\caches\8.11.1\transforms\2426d90400d35b805901bbf30900b666\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+594            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+594-->[com.google.android.gms:play-services-base:18.1.0] D:\Gradle\caches\8.11.1\transforms\2426d90400d35b805901bbf30900b666\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+595            android:exported="false"
+595-->[com.google.android.gms:play-services-base:18.1.0] D:\Gradle\caches\8.11.1\transforms\2426d90400d35b805901bbf30900b666\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+596            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+596-->[com.google.android.gms:play-services-base:18.1.0] D:\Gradle\caches\8.11.1\transforms\2426d90400d35b805901bbf30900b666\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+597
+598        <provider
+598-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+599            android:name="com.google.firebase.provider.FirebaseInitProvider"
+599-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+600            android:authorities="com.tournaments.chachhaesports.firebaseinitprovider"
+600-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+601            android:directBootAware="true"
+601-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+602            android:exported="false"
+602-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+603            android:initOrder="100" />
+603-->[com.google.firebase:firebase-common:21.0.0] D:\Gradle\caches\8.11.1\transforms\d5e2601544e1a7ad2d9a6f6607f36465\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+604        <provider
+604-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+605            android:name="androidx.startup.InitializationProvider"
+605-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+606            android:authorities="com.tournaments.chachhaesports.androidx-startup"
+606-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+607            android:exported="false" >
+607-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+608            <meta-data
+608-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+609                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+609-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+610                android:value="androidx.startup" />
+610-->[androidx.emoji2:emoji2:1.3.0] D:\Gradle\caches\8.11.1\transforms\88d2e5d83fe40144b615d8d96da8e7f0\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+611            <meta-data
+611-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:36:13-38:52
+612                android:name="androidx.work.WorkManagerInitializer"
+612-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:37:17-68
+613                android:value="androidx.startup" />
+613-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:38:17-49
+614            <meta-data
+614-->[androidx.lifecycle:lifecycle-process:2.6.2] D:\Gradle\caches\8.11.1\transforms\ca2ba0835d38f7b65d48f9c4f51fab47\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+615                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+615-->[androidx.lifecycle:lifecycle-process:2.6.2] D:\Gradle\caches\8.11.1\transforms\ca2ba0835d38f7b65d48f9c4f51fab47\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+616                android:value="androidx.startup" />
+616-->[androidx.lifecycle:lifecycle-process:2.6.2] D:\Gradle\caches\8.11.1\transforms\ca2ba0835d38f7b65d48f9c4f51fab47\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+617            <meta-data
+617-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+618                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+618-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+619                android:value="androidx.startup" />
+619-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+620        </provider>
+621
+622        <service
+622-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:41:9-46:35
+623            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+623-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:42:13-88
+624            android:directBootAware="false"
+624-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:43:13-44
+625            android:enabled="@bool/enable_system_alarm_service_default"
+625-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:44:13-72
+626            android:exported="false" />
+626-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:45:13-37
+627        <service
+627-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:47:9-53:35
+628            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+628-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:48:13-84
+629            android:directBootAware="false"
+629-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:49:13-44
+630            android:enabled="@bool/enable_system_job_service_default"
+630-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:50:13-70
+631            android:exported="true"
+631-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:51:13-36
+632            android:permission="android.permission.BIND_JOB_SERVICE" />
+632-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:52:13-69
+633        <service
+633-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:54:9-59:35
+634            android:name="androidx.work.impl.foreground.SystemForegroundService"
+634-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:55:13-81
+635            android:directBootAware="false"
+635-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:56:13-44
+636            android:enabled="@bool/enable_system_foreground_service_default"
+636-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:57:13-77
+637            android:exported="false" />
+637-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:58:13-37
+638
+639        <receiver
+639-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:61:9-66:35
+640            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+640-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:62:13-88
+641            android:directBootAware="false"
+641-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:63:13-44
+642            android:enabled="true"
+642-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:64:13-35
+643            android:exported="false" />
+643-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:65:13-37
+644        <receiver
+644-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:67:9-77:20
+645            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+645-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:68:13-106
+646            android:directBootAware="false"
+646-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:69:13-44
+647            android:enabled="false"
+647-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:70:13-36
+648            android:exported="false" >
+648-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:71:13-37
+649            <intent-filter>
+649-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:73:13-76:29
+650                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+650-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:17-87
+650-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:25-84
+651                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+651-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:17-90
+651-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:25-87
+652            </intent-filter>
+653        </receiver>
+654        <receiver
+654-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:78:9-88:20
+655            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+655-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:79:13-104
+656            android:directBootAware="false"
+656-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:80:13-44
+657            android:enabled="false"
+657-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:81:13-36
+658            android:exported="false" >
+658-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:82:13-37
+659            <intent-filter>
+659-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:84:13-87:29
+660                <action android:name="android.intent.action.BATTERY_OKAY" />
+660-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:17-77
+660-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:25-74
+661                <action android:name="android.intent.action.BATTERY_LOW" />
+661-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:17-76
+661-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:25-73
+662            </intent-filter>
+663        </receiver>
+664        <receiver
+664-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:89:9-99:20
+665            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+665-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:90:13-104
+666            android:directBootAware="false"
+666-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:91:13-44
+667            android:enabled="false"
+667-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:92:13-36
+668            android:exported="false" >
+668-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:93:13-37
+669            <intent-filter>
+669-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:95:13-98:29
+670                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+670-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:17-83
+670-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:25-80
+671                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+671-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:17-82
+671-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:25-79
+672            </intent-filter>
+673        </receiver>
+674        <receiver
+674-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:100:9-109:20
+675            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+675-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:101:13-103
+676            android:directBootAware="false"
+676-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:102:13-44
+677            android:enabled="false"
+677-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:103:13-36
+678            android:exported="false" >
+678-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:104:13-37
+679            <intent-filter>
+679-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:106:13-108:29
+680                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+680-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:17-79
+680-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:25-76
+681            </intent-filter>
+682        </receiver>
+683        <receiver
+683-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:110:9-121:20
+684            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+684-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:111:13-88
+685            android:directBootAware="false"
+685-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:112:13-44
+686            android:enabled="false"
+686-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:113:13-36
+687            android:exported="false" >
+687-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:114:13-37
+688            <intent-filter>
+688-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:116:13-120:29
+689                <action android:name="android.intent.action.BOOT_COMPLETED" />
+689-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:108:17-79
+689-->[com.onesignal:OneSignal:4.7.0] D:\Gradle\caches\8.11.1\transforms\4e1076dab978dcdd53d310a19a3c05e6\transformed\OneSignal-4.7.0\AndroidManifest.xml:108:25-76
+690                <action android:name="android.intent.action.TIME_SET" />
+690-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:17-73
+690-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:25-70
+691                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+691-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:17-81
+691-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:25-78
+692            </intent-filter>
+693        </receiver>
+694        <receiver
+694-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:122:9-131:20
+695            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+695-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:123:13-99
+696            android:directBootAware="false"
+696-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:124:13-44
+697            android:enabled="@bool/enable_system_alarm_service_default"
+697-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:125:13-72
+698            android:exported="false" >
+698-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:126:13-37
+699            <intent-filter>
+699-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:128:13-130:29
+700                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+700-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:17-98
+700-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:25-95
+701            </intent-filter>
+702        </receiver>
+703        <receiver
+703-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:132:9-142:20
+704            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+704-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:133:13-78
+705            android:directBootAware="false"
+705-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:134:13-44
+706            android:enabled="true"
+706-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:135:13-35
+707            android:exported="true"
+707-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:136:13-36
+708            android:permission="android.permission.DUMP" >
+708-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:137:13-57
+709            <intent-filter>
+709-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:139:13-141:29
+710                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+710-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:17-88
+710-->[androidx.work:work-runtime:2.7.1] D:\Gradle\caches\8.11.1\transforms\55db55048b801ca5a54738052911900a\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:25-85
+711            </intent-filter>
+712        </receiver>
+713
+714        <uses-library
+714-->[androidx.window:window:1.0.0] D:\Gradle\caches\8.11.1\transforms\62b79c8b541ce039a546c14718f2ad31\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+715            android:name="androidx.window.extensions"
+715-->[androidx.window:window:1.0.0] D:\Gradle\caches\8.11.1\transforms\62b79c8b541ce039a546c14718f2ad31\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+716            android:required="false" />
+716-->[androidx.window:window:1.0.0] D:\Gradle\caches\8.11.1\transforms\62b79c8b541ce039a546c14718f2ad31\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+717        <uses-library
+717-->[androidx.window:window:1.0.0] D:\Gradle\caches\8.11.1\transforms\62b79c8b541ce039a546c14718f2ad31\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+718            android:name="androidx.window.sidecar"
+718-->[androidx.window:window:1.0.0] D:\Gradle\caches\8.11.1\transforms\62b79c8b541ce039a546c14718f2ad31\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+719            android:required="false" />
+719-->[androidx.window:window:1.0.0] D:\Gradle\caches\8.11.1\transforms\62b79c8b541ce039a546c14718f2ad31\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+720
+721        <meta-data
+721-->[com.google.android.gms:play-services-basement:18.4.0] D:\Gradle\caches\8.11.1\transforms\c2988c3fafc6ab7f3afc539efdd882b1\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+722            android:name="com.google.android.gms.version"
+722-->[com.google.android.gms:play-services-basement:18.4.0] D:\Gradle\caches\8.11.1\transforms\c2988c3fafc6ab7f3afc539efdd882b1\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+723            android:value="@integer/google_play_services_version" />
+723-->[com.google.android.gms:play-services-basement:18.4.0] D:\Gradle\caches\8.11.1\transforms\c2988c3fafc6ab7f3afc539efdd882b1\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+724
+725        <activity
+725-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+726            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+726-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+727            android:clearTaskOnLaunch="true"
+727-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+728            android:screenOrientation="sensorLandscape"
+728-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+729            android:stateNotNeeded="true"
+729-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+730            android:theme="@style/zxing_CaptureTheme"
+730-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+731            android:windowSoftInputMode="stateAlwaysHidden" />
+731-->[com.journeyapps:zxing-android-embedded:4.3.0] D:\Gradle\caches\8.11.1\transforms\c2b6d0538f8fc2bbf00509e51e42c704\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+732
+733        <receiver
+733-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+734            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+734-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+735            android:directBootAware="false"
+735-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+736            android:enabled="true"
+736-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+737            android:exported="true"
+737-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+738            android:permission="android.permission.DUMP" >
+738-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+739            <intent-filter>
+739-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+740                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+740-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+740-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+741            </intent-filter>
+742            <intent-filter>
+742-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+743                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+743-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+743-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+744            </intent-filter>
+745            <intent-filter>
+745-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+746                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+746-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+746-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+747            </intent-filter>
+748            <intent-filter>
+748-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+749                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+749-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+749-->[androidx.profileinstaller:profileinstaller:1.4.0] D:\Gradle\caches\8.11.1\transforms\b7ad43b4e2e2e4a7ecfa84810a79d087\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+750            </intent-filter>
+751        </receiver>
+752
+753        <service
+753-->[com.google.android.datatransport:transport-backend-cct:3.1.9] D:\Gradle\caches\8.11.1\transforms\8f8f5ff0b79de1d063aa5a965589389b\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+754            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+754-->[com.google.android.datatransport:transport-backend-cct:3.1.9] D:\Gradle\caches\8.11.1\transforms\8f8f5ff0b79de1d063aa5a965589389b\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+755            android:exported="false" >
+755-->[com.google.android.datatransport:transport-backend-cct:3.1.9] D:\Gradle\caches\8.11.1\transforms\8f8f5ff0b79de1d063aa5a965589389b\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+756            <meta-data
+756-->[com.google.android.datatransport:transport-backend-cct:3.1.9] D:\Gradle\caches\8.11.1\transforms\8f8f5ff0b79de1d063aa5a965589389b\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+757                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+757-->[com.google.android.datatransport:transport-backend-cct:3.1.9] D:\Gradle\caches\8.11.1\transforms\8f8f5ff0b79de1d063aa5a965589389b\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+758                android:value="cct" />
+758-->[com.google.android.datatransport:transport-backend-cct:3.1.9] D:\Gradle\caches\8.11.1\transforms\8f8f5ff0b79de1d063aa5a965589389b\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+759        </service>
+760        <service
+760-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+761            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+761-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+762            android:exported="false"
+762-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+763            android:permission="android.permission.BIND_JOB_SERVICE" >
+763-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+764        </service>
+765
+766        <receiver
+766-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+767            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+767-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+768            android:exported="false" />
+768-->[com.google.android.datatransport:transport-runtime:3.1.9] D:\Gradle\caches\8.11.1\transforms\2d77b90c45ce87f60567ec147c8d2394\transformed\transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+769
+770        <service
+770-->[androidx.room:room-runtime:2.2.5] D:\Gradle\caches\8.11.1\transforms\8a5a05e5208715c5b627735580f0466f\transformed\room-runtime-2.2.5\AndroidManifest.xml:25:9-28:40
+771            android:name="androidx.room.MultiInstanceInvalidationService"
+771-->[androidx.room:room-runtime:2.2.5] D:\Gradle\caches\8.11.1\transforms\8a5a05e5208715c5b627735580f0466f\transformed\room-runtime-2.2.5\AndroidManifest.xml:26:13-74
+772            android:directBootAware="true"
+772-->[androidx.room:room-runtime:2.2.5] D:\Gradle\caches\8.11.1\transforms\8a5a05e5208715c5b627735580f0466f\transformed\room-runtime-2.2.5\AndroidManifest.xml:27:13-43
+773            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+773-->[androidx.room:room-runtime:2.2.5] D:\Gradle\caches\8.11.1\transforms\8a5a05e5208715c5b627735580f0466f\transformed\room-runtime-2.2.5\AndroidManifest.xml:28:13-37
+774        <activity
+774-->[com.google.android.play:core-common:2.0.3] D:\Gradle\caches\8.11.1\transforms\59271d403832b062887a3e7f2ffa05f8\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+775            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+775-->[com.google.android.play:core-common:2.0.3] D:\Gradle\caches\8.11.1\transforms\59271d403832b062887a3e7f2ffa05f8\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93
+776            android:exported="false"
+776-->[com.google.android.play:core-common:2.0.3] D:\Gradle\caches\8.11.1\transforms\59271d403832b062887a3e7f2ffa05f8\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+777            android:stateNotNeeded="true"
+777-->[com.google.android.play:core-common:2.0.3] D:\Gradle\caches\8.11.1\transforms\59271d403832b062887a3e7f2ffa05f8\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+778            android:theme="@style/Theme.PlayCore.Transparent" />
+778-->[com.google.android.play:core-common:2.0.3] D:\Gradle\caches\8.11.1\transforms\59271d403832b062887a3e7f2ffa05f8\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+779    </application>
+780
+781</manifest>

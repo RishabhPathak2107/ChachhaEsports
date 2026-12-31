@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.tournaments.chachhaesports.app-mergeDebugResources-3:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "D:\\Gradle\\caches\\8.11.1\\transforms\\874a7b5ceb316af1369e891ddd6a7731\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

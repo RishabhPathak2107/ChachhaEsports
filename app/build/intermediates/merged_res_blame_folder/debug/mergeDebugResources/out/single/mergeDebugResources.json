@@ -1,0 +1,994 @@
+[
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_br.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/br.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_youtube_logo.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/youtube_logo.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_status_failed_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/status_failed_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_howtojoin.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/howtojoin.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_ai_agent.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_ai_agent.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_img1.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/img1.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_item_result.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/item_result.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_main.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_notifications_black_24dp.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_notifications_black_24dp.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_stats_card_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/stats_card_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_white_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_white_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_logout.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_logout.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/xml_backup_rules.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_battle_royale.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_battle_royale.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_lucky_draw.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_lucky_draw.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_angled_locked.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_angled_locked.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_arrow_white.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/arrow_white.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_dialogue_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/dialogue_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_ff_match_skeleton.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/ff_match_skeleton.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_button_gray_rounded.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/button_gray_rounded.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_search.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_announcement.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/announcement.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_contactus.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_contactus.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_round_white_circle.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/round_white_circle.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_referearn_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/referearn_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_free_match_code.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_free_match_code.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_elite_input_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/elite_input_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_luckydraw_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/luckydraw_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_logout.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/logout.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_gamer_card.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_gamer_card.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_button_yellow_rounded.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/button_yellow_rounded.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rupee16.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rupee16.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_cancel_btn.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/cancel_btn.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_yellow.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_yellow.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_sample_avatar.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/sample_avatar.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_login.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_balance_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/balance_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_leaderboard_item_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/leaderboard_item_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_angled_green.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_angled_green.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bronze.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bronze.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_ign_verification.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_ign_verification.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_chat_bubble_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/chat_bubble_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_notification.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/notification.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_completedd.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/completedd.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_withdraw_item.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/withdraw_item.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_splash_logo.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_splash_logo.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_cancel.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_cancel.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_cs1.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/cs1.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_user_search.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_user_search.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_surv.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/surv.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_self.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_self.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_dialog_red_rounded.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_dialog_red_rounded.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_ongoing.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_ongoing.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_details.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_details.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_withdraw.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_withdraw.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_louddesign.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/louddesign.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_dialog_session_logout.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_dialog_session_logout.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_bg_dark_blue.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_bg_dark_blue.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_refer_text_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/refer_text_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_notification2.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/notification2.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_message_item.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/message_item.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_dashboard.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_leaderboard_highlight.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_leaderboard_highlight.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_join_btn.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/join_btn.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/anim_rotate.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/anim/rotate.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_arrow_right.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/arrow_right.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_angled_red.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_angled_red.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_bg_dark_gray.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_bg_dark_gray.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_arrow_right2.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/arrow_right2.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_notification_detail.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_notification_detail.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_card_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_card_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_rounded_blue.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_rounded_blue.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_circle.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/circle.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_my_matches.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/my_matches.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_cs2.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/cs2.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_leaderboard.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_leaderboard.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_cs_result.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_cs_result.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_payment.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_device_logout_warning.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_device_logout_warning.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_badge_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/badge_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_layout_match_page.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/layout_match_page.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_lw_result.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_lw_result.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_playstore_logo.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/playstore_logo.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_contactus.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/contactus.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_user.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/user.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_red_dot_badge.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/red_dot_badge.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_contactusimage.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/contactusimage.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_custom_progress_layout.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/custom_progress_layout.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_lucky_draw_bg.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/lucky_draw_bg.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_lucky.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/lucky.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_br_result.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_br_result.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_image_bg.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/image_bg.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_outline_button_blue.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/outline_button_blue.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_chat.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/chat.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_notification_bg2.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/notification_bg2.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_transaction.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_transaction.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_home_black_24dp.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_home_black_24dp.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_noti_image.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/noti_image.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_coin.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_coin.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_profile.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_myprofile.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/myprofile.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_lightblue.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/lightblue.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_user.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_user.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_splash_gradient.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_splash_gradient.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_ff_match_deisgn.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/ff_match_deisgn.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_ld_match.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_ld_match.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_session_logout.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_session_logout.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_referearn.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/referearn.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_box_bg2.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/box_bg2.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_cs_match.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_cs_match.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_missions.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_missions.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_add_money_item.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/add_money_item.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_resend_verification.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_resend_verification.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_lw1.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/lw1.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_refer_earn.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_refer_earn.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_esports_card.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_esports_card.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_smile.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/smile.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_edittext_chat.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_edittext_chat.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_leaderboard.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/leaderboard.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_darkblue.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/darkblue.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_upcoming.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/upcoming.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_insta_logo.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/insta_logo.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_edittext_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/edittext_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_game_uid.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_game_uid.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rounded_edittext.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rounded_edittext.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_status_pending_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/status_pending_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bonus.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bonus.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_br_match.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_br_match.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_nav_item_color.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/nav_item_color.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_transaction_card_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/transaction_card_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_notifications.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_notifications.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_match_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/match_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_arrows.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/arrows.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_status_success_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/status_success_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_img.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/img.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_red.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/red.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_logo.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/logo.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_main_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/main_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/xml_debug_network.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-debug-6:/xml/debug_network.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/navigation_mobile_navigation.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/navigation/mobile_navigation.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_eye.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_dialog_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_register.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/register.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_input_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/input_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_lw_match.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_lw_match.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_green.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/green.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_button_border.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/button_border.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_megaphone.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/megaphone.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_done.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_done.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_other.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_other.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_signup.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_item_user_search.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/item_user_search.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_filter.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_black_layer.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/black_layer.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_skyblue.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/skyblue.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_chat_message.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_chat_message.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_transaction_details.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_transaction_details.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_slot_and_uid.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_slot_and_uid.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_result_design.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/result_design.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_howtowithdraw.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/howtowithdraw.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_tab_selected.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_tab_selected.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_item_slot.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/item_slot.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_arrow.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/arrow.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_locked_feature.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_locked_feature.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_transaction_item.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/transaction_item.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_add_money.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_add_money.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_notification.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_notification.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_box_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/box_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_trophy.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/trophy.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_leaderboard_item.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/leaderboard_item.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_gamer_card.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_gamer_card.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_withdraw_form.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_withdraw_form.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_ld_result.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_ld_result.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_item_mission.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/item_mission.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_dashboard_black_24dp.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_dashboard_black_24dp.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_progress_red.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/progress_red.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_playgame.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/playgame.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_view_joined_details.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_view_joined_details.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_forgot_pass.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_forgot_pass.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_result.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_upi_logo.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/upi_logo.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_logout.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_logout.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_result.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/result.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_upcoming.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_upcoming.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_fragment_home.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/color_card_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/color/card_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_google_icon.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/google_icon.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_app_update.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_app_update.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/xml_file_paths.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_wallet.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_wallet.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_angled_gold.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_angled_gold.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_lucky_draw_result_bg.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/lucky_draw_result_bg.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_twitter_logo.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/twitter_logo.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_red_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/red_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_loudspeaker.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/loudspeaker.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ic_eye_off.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ic_eye_off.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_btn_purple_rounded.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/btn_purple_rounded.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_bg_send_button.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/bg_send_button.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_button_gray.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/button_gray.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rupee.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rupee.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_rupees_hd.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/rupees_hd.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_buy_products_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/buy_products_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_ongoing.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/ongoing.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_mywallet.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/mywallet.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_custom_progress_layout2.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/custom_progress_layout2.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_buy_products.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/buy_products.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_dialog_congratulations.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/dialog_congratulations.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/xml_data_extraction_rules.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_notification_item.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/notification_item.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/layout_activity_completed.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/layout/activity_completed.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_silver.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/silver.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_crown.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/crown.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_edit_text_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/edit_text_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_txnupper.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/txnupper.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_dialog_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/dialog_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_add_money.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/add_money.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_details.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/details.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_games.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/games.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_fb_logo.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/fb_logo.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_gold.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/gold.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_slide_show.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/slide_show.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_lw2.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/lw2.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_button_background.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_joinfor.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/joinfor.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_right.webp.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/right.webp"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_id_card.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/id_card.png"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/drawable_elite_card_bg.xml.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/drawable/elite_card_bg.xml"
+    },
+    {
+        "merged": "com.tournaments.chachhaesports.app-debug-5:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.tournaments.chachhaesports.app-main-7:/mipmap-xxxhdpi/ic_launcher_round.png"
+    }
+]

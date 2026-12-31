@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.tournaments.chachhaesports.app-mergeDebugResources-3:/values-v29/values-v29.xml",
+            "map": [
+                {
+                    "source": "D:\\Gradle\\caches\\8.11.1\\transforms\\69d5d1cc3941f495098f7534cf4459b9\\transformed\\core-splashscreen-1.0.1\\res\\values-v29\\values-v29.xml",
+                    "from": {
+                        "startLines": "2,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,374",
+                        "endLines": "6,8",
+                        "endColumns": "12,12",
+                        "endOffsets": "369,464"
+                    }
+                }
+            ]
+        }
+    ]
+}

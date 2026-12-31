@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://chachha-esports-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">549511017705</string>
+    <string name="google_api_key" translatable="false">AIzaSyCQG6ObTdHH36qrDTz2MZmISCBzuruHqm0</string>
+    <string name="google_app_id" translatable="false">1:549511017705:android:231287b08e8093f06e6c78</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCQG6ObTdHH36qrDTz2MZmISCBzuruHqm0</string>
+    <string name="google_storage_bucket" translatable="false">chachha-esports.firebasestorage.app</string>
+    <string name="project_id" translatable="false">chachha-esports</string>
+</resources>

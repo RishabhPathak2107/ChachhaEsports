@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="colorCardBg">#222222</color>
+    <color name="colorDarkBlue">#031d38</color>
+    <color name="colorDivider">#DDDDDD</color>
+    <color name="colorGreen">#00C853</color>
+    <color name="colorLightGray">#CCCCCC</color>
+    <color name="colorPrimary">#2C0168</color>
+    <color name="colorRed">#D32F2F</color>
+    <color name="colorYellow">#FFC107</color>
+    <color name="gray">#1F2937</color>
+    <color name="ic_launcher_background">#0A0D10</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <drawable name="Dtl"/>
+    <string name="REFER"><u>REFER</u></string>
+    <string name="app_name">Chachha Esports</string>
+    <string name="default_web_client_id">217598476407-l2h66rtbf7u8tlcu1giupr7o576sa1n3.apps.googleusercontent.com</string>
+    <string name="firebase_database_url" translatable="false">https://chachha-esports-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">549511017705</string>
+    <string name="google_api_key" translatable="false">AIzaSyCQG6ObTdHH36qrDTz2MZmISCBzuruHqm0</string>
+    <string name="google_app_id" translatable="false">1:549511017705:android:231287b08e8093f06e6c78</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCQG6ObTdHH36qrDTz2MZmISCBzuruHqm0</string>
+    <string name="google_storage_bucket" translatable="false">chachha-esports.firebasestorage.app</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="project_id" translatable="false">chachha-esports</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_home">Home</string>
+    <string name="title_notifications">Notifications</string>
+    <style name="CustomTabTextAppearance" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">12dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/colorDarkBlue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/colorDarkBlue</item>
+        <item name="postSplashScreenTheme">@style/Theme.TuskEsport</item>
+    </style>
+    <style name="Theme.TuskEsport" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="TopRoundedCorners" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">5dp</item>
+        <item name="cornerSizeTopRight">5dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>
